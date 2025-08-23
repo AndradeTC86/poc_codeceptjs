@@ -1,0 +1,23 @@
+{
+  "name": "poc_codeceptjs",
+  "version": "1.0.0",
+  "description": "POC para estudo do framework de automação de testes CodeceptJS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndradeTC86/poc_codeceptjs.git"
+  },
+  "author": "thiago.andrade",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AndradeTC86/poc_codeceptjs/issues"
+  },
+  "homepage": "https://github.com/AndradeTC86/poc_codeceptjs#readme",
+  "dependencies": {
+    "codeceptjs": "^3.7.4",
+    "puppeteer": "^24.17.0"
+  }
+}
